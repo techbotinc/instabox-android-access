@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mera Android — InstaBox</title>
+<style>
+  :root{
+    --bg:#0b1220; --card:#131c2e; --card2:#182338; --line:#24314d;
+    --text:#eef2f8; --muted:#9fb0c9; --green:#22c55e; --green-d:#16a34a;
+    --amber:#f59e0b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:radial-gradient(900px 500px at 50% -10%,#1b2a47 0%,var(--bg) 60%);
+    color:var(--text);min-height:100vh;padding:24px 16px 40px;
+    display:flex;justify-content:center;
+  }
+  .wrap{width:100%;max-width:520px}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:6px 14px;
+    font-size:13px;color:var(--muted);margin-bottom:18px;
+  }
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--green);
+    box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+  h1{font-size:30px;line-height:1.2;margin-bottom:8px}
+  h1 .urdu{color:var(--green)}
+  .sub{color:var(--muted);font-size:15px;line-height:1.55;margin-bottom:24px}
+  .machine{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:16px 18px;margin-bottom:20px;display:flex;align-items:center;gap:14px;
+  }
+  .machine svg{flex:0 0 auto}
+  .machine .name{font-weight:700;font-size:16px}
+  .machine .spec{color:var(--muted);font-size:13px;margin-top:2px;line-height:1.5}
+  .open-btn{
+    display:flex;align-items:center;justify-content:center;gap:10px;
+    background:linear-gradient(180deg,var(--green),var(--green-d));
+    color:#fff;text-decoration:none;font-size:19px;font-weight:800;
+    padding:18px 20px;border-radius:16px;width:100%;
+    box-shadow:0 10px 28px rgba(34,197,94,.35);
+  }
+  .open-btn:active{transform:scale(.985)}
+  .open-note{text-align:center;color:var(--muted);font-size:13px;margin:10px 0 26px}
+  h2{font-size:17px;margin-bottom:14px}
+  .steps{display:flex;flex-direction:column;gap:10px;margin-bottom:26px}
+  .step{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 16px;display:flex;gap:14px;align-items:flex-start;
+  }
+  .num{
+    flex:0 0 auto;width:28px;height:28px;border-radius:50%;
+    background:var(--card2);border:1px solid var(--line);color:var(--green);
+    font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;
+  }
+  .step p{font-size:15px;line-height:1.55}
+  .step p b{color:#fff}
+  .step .small{color:var(--muted);font-size:13px}
+  .warn{
+    background:rgba(245,158,11,.09);border:1px solid rgba(245,158,11,.4);
+    border-radius:14px;padding:14px 16px;display:flex;gap:12px;margin-bottom:12px;
+  }
+  .warn svg{flex:0 0 auto;margin-top:2px}
+  .warn p{font-size:14px;line-height:1.6}
+  .info{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 16px;font-size:14px;line-height:1.65;color:var(--muted);
+  }
+  .info b{color:var(--text)}
+  footer{text-align:center;color:#5f7089;font-size:12px;margin-top:28px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="badge"><span class="dot"></span> InstaBox &middot; Android 14</div>
+
+  <h1>Mera Android<br><span class="urdu">Browser se kholein</span></h1>
+  <p class="sub">Ye aap ki cloud machine hai jis ke andar Android phone chal raha hai.
+  Neeche wala button dabayein, login karein, aur phone ki screen aap ke samne hogi.</p>
+
+  <div class="machine">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="6" y="2" width="12" height="20" rx="2.5"/>
+      <line x1="10" y1="18.5" x2="14" y2="18.5"/>
+    </svg>
+    <div>
+      <div class="name">warm-fern-4644</div>
+      <div class="spec">Android 14 &middot; 4 CPU &middot; 8 GB RAM &middot; 20 GB storage<br>
+      Account: therealnomi1@gmail.com</div>
+    </div>
+  </div>
+
+  <a class="open-btn" href="https://dashboard.instabox.sh/machines" target="_blank" rel="noopener">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="6 3 20 12 6 21 6 3" fill="#fff" stroke="none"/>
+    </svg>
+    Android Kholein
+  </a>
+  <p class="open-note">Button dabane se InstaBox dashboard nayi tab me khulega</p>
+
+  <h2>Tareeqa — sirf 5 qadam</h2>
+  <div class="steps">
+    <div class="step"><div class="num">1</div>
+      <p><b>"Android Kholein"</b> wala green button dabayein.</p></div>
+    <div class="step"><div class="num">2</div>
+      <p><b>Google se login</b> karein — wahi account: <b>therealnomi1@gmail.com</b>
+      <span class="small">(pehli dafa login manga jayega, phir yaad rahega)</span></p></div>
+    <div class="step"><div class="num">3</div>
+      <p>Machine <b>warm-fern-4644</b> par click karein.</p></div>
+    <div class="step"><div class="num">4</div>
+      <p>Upar wale tabs me se <b>Computer</b> tab kholein.</p></div>
+    <div class="step"><div class="num">5</div>
+      <p>Desktop par <b>Android</b> wali window me phone ki screen hogi —
+      mouse ya touch se aam phone ki tarah chaleyin.</p></div>
+  </div>
+
+  <div class="warn">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+    </svg>
+    <p><b>Machine so sakti hai:</b> 30 minute istemal na ho to machine khud pause ho jati hai.
+    Ghabrayein nahi — dashboard me machine par <b>Resume</b> dabayein, chand second me wapas on ho jayegi.
+    Aap ka data aur apps mehfooz rehte hain.</p>
+  </div>
+
+  <div class="info">
+    <b>Note:</b> Is Android me <b>Play Store / Google services nahi</b> hain — apps APK file se
+    install hoti hain. Koi app lagani ho to Muse ko bata dein, wo install kar dega.
+    Ye free machine hai, is liye hamesha online nahi rehti — testing ke liye best hai.
+  </div>
+
+  <footer>InstaBox free machine &middot; warm-fern-4644<br>Ye page sirf shortcut hai — asal phone InstaBox dashboard ke andar hai</footer>
+
+</div>
+</body>
+</html>
